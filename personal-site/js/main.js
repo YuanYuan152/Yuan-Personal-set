@@ -327,6 +327,102 @@
     });
   }
 
+  function scrollAlbum(track, direction) {
+    var slide = track.querySelector(".life-slide");
+    if (!slide) return;
+    var amount = slide.getBoundingClientRect().width + 12;
+    track.scrollBy({
+      left: direction * amount,
+      behavior: prefersReducedMotion() ? "auto" : "smooth"
+    });
+  }
+
+  function syncAlbumControls(track, prevBtn, nextBtn) {
+    var max = Math.max(0, track.scrollWidth - track.clientWidth - 1);
+    var atStart = track.scrollLeft <= 1;
+    var atEnd = track.scrollLeft >= max;
+    prevBtn.disabled = atStart;
+    nextBtn.disabled = atEnd;
+  }
+
+  function renderLife(life) {
+    var root = document.getElementById("life-albums");
+    if (!root) return;
+    root.replaceChildren();
+    var albums = life.albums || [];
+    if (!albums.length) {
+      var empty = document.createElement("p");
+      empty.className = "empty";
+      empty.textContent = dict().ui.empty;
+      root.appendChild(empty);
+      return;
+    }
+
+    albums.forEach(function (album, albumIndex) {
+      var block = document.createElement("article");
+      block.className = "life-album";
+
+      var head = document.createElement("div");
+      head.className = "life-album-head";
+
+      var title = document.createElement("h3");
+      title.className = "life-album-title";
+      title.id = "life-album-" + album.id;
+      title.textContent = album.title;
+
+      var controls = document.createElement("div");
+      controls.className = "life-album-controls";
+
+      var prevBtn = document.createElement("button");
+      prevBtn.type = "button";
+      prevBtn.className = "life-nav";
+      prevBtn.setAttribute("aria-label", life.prev);
+      prevBtn.textContent = "‹";
+
+      var nextBtn = document.createElement("button");
+      nextBtn.type = "button";
+      nextBtn.className = "life-nav";
+      nextBtn.setAttribute("aria-label", life.next);
+      nextBtn.textContent = "›";
+
+      controls.append(prevBtn, nextBtn);
+      head.append(title, controls);
+
+      var track = document.createElement("div");
+      track.className = "life-track";
+      track.setAttribute("tabindex", "0");
+      track.setAttribute("role", "region");
+      track.setAttribute("aria-labelledby", title.id);
+      track.setAttribute("aria-roledescription", "carousel");
+
+      (album.images || []).forEach(function (src, imageIndex) {
+        var figure = document.createElement("figure");
+        figure.className = "life-slide";
+        var img = document.createElement("img");
+        img.src = src;
+        img.alt = album.title + " " + String(imageIndex + 1);
+        img.loading = albumIndex === 0 && imageIndex < 2 ? "eager" : "lazy";
+        img.decoding = "async";
+        figure.appendChild(img);
+        track.appendChild(figure);
+      });
+
+      prevBtn.addEventListener("click", function () {
+        scrollAlbum(track, -1);
+      });
+      nextBtn.addEventListener("click", function () {
+        scrollAlbum(track, 1);
+      });
+      track.addEventListener("scroll", function () {
+        syncAlbumControls(track, prevBtn, nextBtn);
+      }, { passive: true });
+
+      block.append(head, track);
+      root.appendChild(block);
+      syncAlbumControls(track, prevBtn, nextBtn);
+    });
+  }
+
   function apply(announce) {
     var copy = dict();
     document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
@@ -361,6 +457,7 @@
     renderCards("work", copy.work.items, copy.fields.role, copy.fields.gains);
     renderCards("education", copy.education.items, copy.fields.degree, copy.fields.highlights);
     renderCards("internships", copy.internships.items, copy.fields.role, copy.fields.highlights);
+    renderLife(copy.life);
     renderChannels(copy.contact.channels);
     syncMenu();
 

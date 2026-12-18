@@ -426,9 +426,107 @@ h2 {
 .about-copy,
 .statement,
 .cards,
-.channels {
+.channels,
+.life-albums {
   margin-left: calc(var(--gutter) + 0.85rem);
   max-width: 40rem;
+}
+
+.life-albums {
+  max-width: min(52rem, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.life-album-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.life-album-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+}
+
+.life-album-controls {
+  display: inline-flex;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.life-nav {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color var(--motion), border-color var(--motion), background var(--motion);
+}
+
+.life-nav:hover:not(:disabled),
+.life-nav:focus-visible {
+  color: var(--skin);
+  border-color: rgba(231, 183, 168, 0.45);
+}
+
+.life-nav:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.life-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0.15rem;
+  padding-bottom: 0.35rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(231, 183, 168, 0.45) transparent;
+}
+
+.life-track:focus-visible {
+  outline-offset: 4px;
+}
+
+.life-slide {
+  flex: 0 0 auto;
+  width: min(14.5rem, 72vw);
+  margin: 0;
+  scroll-snap-align: start;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.life-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .statement {
@@ -754,8 +852,13 @@ h2 {
   .statement,
   .cards,
   .channels,
+  .life-albums,
   .footer-bar {
     margin-left: 0;
+  }
+
+  .life-slide {
+    width: min(13rem, 78vw);
   }
 
   .card-toggle {

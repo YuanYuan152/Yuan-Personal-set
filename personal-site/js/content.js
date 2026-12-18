@@ -10,7 +10,8 @@
  * Edit zh and en together and keep the same shape.
  * Unknown facts stay 「待补充」 / "To be added".
  *
- * Education, internships, and life are intentionally empty.
+ * Education and internships are intentionally empty.
+ * Life albums live under life.albums; edit image paths in both languages.
  * To add an internship later, push one object into internships.items
  * in BOTH languages:
  *
@@ -247,7 +248,42 @@ window.SITE = {
     life: {
       index: "05",
       title: "生活",
-      body: "我的生活与兴趣待补充。"
+      prev: "上一张",
+      next: "下一张",
+      albums: [
+        {
+          id: "travel",
+          title: "喜欢旅行",
+          images: [
+            "assets/life/life-02.jpg",
+            "assets/life/life-03.jpg",
+            "assets/life/life-04.jpg",
+            "assets/life/life-05.jpg",
+            "assets/life/life-08.jpg",
+            "assets/life/life-10.jpg",
+            "assets/life/life-12.jpg",
+            "assets/life/life-11.jpg",
+            "assets/life/life-13.jpg"
+          ]
+        },
+        {
+          id: "photo",
+          title: "喜欢摄影",
+          images: [
+            "assets/life/life-05.jpg"
+          ]
+        },
+        {
+          id: "hike",
+          title: "喜欢徒步",
+          images: [
+            "assets/life/life-01.jpg",
+            "assets/life/life-06.jpg",
+            "assets/life/life-07.jpg",
+            "assets/life/life-09.jpg"
+          ]
+        }
+      ]
     },
     contact: {
       index: "06",
@@ -492,7 +528,42 @@ window.SITE = {
     life: {
       index: "05",
       title: "Life",
-      body: "My life and interests are to be added."
+      prev: "Previous",
+      next: "Next",
+      albums: [
+        {
+          id: "travel",
+          title: "Travel",
+          images: [
+            "assets/life/life-02.jpg",
+            "assets/life/life-03.jpg",
+            "assets/life/life-04.jpg",
+            "assets/life/life-05.jpg",
+            "assets/life/life-08.jpg",
+            "assets/life/life-10.jpg",
+            "assets/life/life-12.jpg",
+            "assets/life/life-11.jpg",
+            "assets/life/life-13.jpg"
+          ]
+        },
+        {
+          id: "photo",
+          title: "Photography",
+          images: [
+            "assets/life/life-05.jpg"
+          ]
+        },
+        {
+          id: "hike",
+          title: "Hiking",
+          images: [
+            "assets/life/life-01.jpg",
+            "assets/life/life-06.jpg",
+            "assets/life/life-07.jpg",
+            "assets/life/life-09.jpg"
+          ]
+        }
+      ]
     },
     contact: {
       index: "06",
