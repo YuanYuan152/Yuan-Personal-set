@@ -246,6 +246,18 @@
       var body = document.createElement("div");
       body.className = "card-body";
 
+      if (item.image) {
+        var figure = document.createElement("figure");
+        figure.className = "card-photo";
+        var img = document.createElement("img");
+        img.src = item.image;
+        img.alt = text(item.imageAlt, item.org || "");
+        img.loading = "lazy";
+        img.decoding = "async";
+        figure.appendChild(img);
+        body.appendChild(figure);
+      }
+
       if (item.detail) {
         if (item.summary) {
           var intro = document.createElement("p");

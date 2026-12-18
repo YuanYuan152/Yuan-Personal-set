@@ -659,6 +659,22 @@ h2 {
   padding: 0 0 1.35rem 3.15rem;
 }
 
+.card-photo {
+  margin: 0 0 1.15rem;
+  max-width: 14rem;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.card-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+}
+
 .card-points-label {
   margin: 1.15rem 0 0.4rem;
 }
@@ -885,6 +901,10 @@ h2 {
 
   .card-body {
     padding-left: 0;
+  }
+
+  .card-photo {
+    max-width: min(14rem, 70vw);
   }
 
   #hero-facts,

@@ -10,7 +10,6 @@
  * Edit zh and en together and keep the same shape.
  * Unknown facts stay 「待补充」 / "To be added".
  *
- * Education and internships are intentionally empty.
  * Life albums live under life.albums; edit image paths in both languages.
  * To add an internship later, push one object into internships.items
  * in BOTH languages:
@@ -238,12 +237,83 @@ window.SITE = {
     education: {
       index: "03",
       title: "教育",
-      items: []
+      items: [
+        {
+          org: "深圳大学与法国南特高等商学院联合办学",
+          unit: "金融科技学院",
+          time: "2023.09–2025.07",
+          credential: "硕士研究生",
+          place: "深圳",
+          image: "assets/education/masters.jpg",
+          imageAlt: "研究生毕业照",
+          summary: "成绩排名前 5%。主修人工智能与机器学习、Python、区块链、统计学、Access、计量金融学、国际会计。",
+          highlights: [
+            "2024 深圳国际金融科技大赛前十强。",
+            "获深圳大学学业奖学金。"
+          ]
+        },
+        {
+          org: "云南财经大学",
+          unit: "会计学院",
+          time: "2018.09–2022.06",
+          credential: "本科",
+          place: "昆明",
+          image: "assets/education/undergrad.jpg",
+          imageAlt: "本科毕业照",
+          summary: "成绩排名前 15%。主修财务会计系统、中（高）级财务管理、审计学、中级财务会计、管理会计、财务管理。",
+          highlights: [
+            "获云南财经大学奖学金。",
+            "第十五届挑战杯铜奖。",
+            "参与会计学院学生会办公室。"
+          ]
+        }
+      ]
     },
     internships: {
       index: "04",
       title: "实习",
-      items: []
+      items: [
+        {
+          org: "上海永凡信息科技有限公司",
+          unit: "",
+          time: "2025.03–2025.04",
+          credential: "AI 全栈开发师",
+          place: "上海",
+          summary: "根据车企用户开发需求，基于 MCP 协议和 Dify 修改 VS Code 自动化编程助手 Continue 插件，并编写 MCP server 对接云服务器与 RAG 工作流。",
+          highlights: [
+            "我改写了 Continue 插件的 prompt 模板。",
+            "我编写 MCP server 连接云服务器接口，在云服务器中用 Dify 建立 RAG 工作流，利用用例库检索信号库和操作库。",
+            "这些改动增强了大模型在垂域场景下的准确度和能力。"
+          ]
+        },
+        {
+          org: "顺丰速运 · 丰图科技有限公司",
+          unit: "深圳",
+          time: "2024.05–2024.08",
+          credential: "财务助理",
+          place: "深圳",
+          summary: "负责顺象加油平台相关流水录入、报销审核、油站合约审批、库存盘点与进项税台账管理。",
+          highlights: [
+            "我录入总公司下属资质公司在顺象加油平台的银行流水至好会计系统。",
+            "我审核浙江丰行慧运公司 OA 系统全体员工出差等报销，确保合规与流程顺利。",
+            "作为财务 BP，我审批进驻顺象加油平台的油站合约，让业务、法务、财务形成闭环。",
+            "我负责季度末仓库库存盘点，并管理进项税台账。"
+          ]
+        },
+        {
+          org: "信永中和会计师事务所",
+          unit: "八大",
+          time: "2022.03–2022.08",
+          credential: "财务助理",
+          place: "待补充",
+          summary: "在审计部参与彝良县天成矿业有限公司尽职调查，负责固定资产盘点、往来款项函证，并全程参与审计流程。",
+          highlights: [
+            "我负责固定资产盘点以及往来款项函证信息的核实。",
+            "我向项目组负责人确认错报金额的金额和性质是否大于明显微小错报临界值。",
+            "我全程参与了审计工作流程与步骤。"
+          ]
+        }
+      ]
     },
     life: {
       index: "05",
@@ -288,12 +358,12 @@ window.SITE = {
     contact: {
       index: "06",
       title: "联系",
-      lede: "我的联系方式还没填写。",
+      lede: "欢迎通过邮箱或电话联系我。",
       channels: [
-        { label: "邮箱", value: "待补充" },
-        { label: "电话", value: "待补充" },
-        { label: "LinkedIn", value: "待补充" },
-        { label: "其他", value: "待补充" }
+        { label: "邮箱", value: "1142276020@qq.com" },
+        { label: "电话", value: "+86 15240986387" },
+        { label: "籍贯", value: "云南省丽江市" },
+        { label: "LinkedIn", value: "待补充" }
       ]
     },
     fields: {
@@ -518,12 +588,83 @@ window.SITE = {
     education: {
       index: "03",
       title: "Education",
-      items: []
+      items: [
+        {
+          org: "Shenzhen University · Audencia Business School joint program",
+          unit: "School of FinTech",
+          time: "2023.09–2025.07",
+          credential: "Master's",
+          place: "Shenzhen",
+          image: "assets/education/masters.jpg",
+          imageAlt: "Master's graduation photo",
+          summary: "Ranked in the top 5%. Core courses include AI and machine learning, Python, blockchain, statistics, Access, quantitative finance, and international accounting.",
+          highlights: [
+            "Top 10 in the 2024 Shenzhen International FinTech Competition.",
+            "Received a Shenzhen University academic scholarship."
+          ]
+        },
+        {
+          org: "Yunnan University of Finance and Economics",
+          unit: "School of Accounting",
+          time: "2018.09–2022.06",
+          credential: "Bachelor's",
+          place: "Kunming",
+          image: "assets/education/undergrad.jpg",
+          imageAlt: "Undergraduate graduation photo",
+          summary: "Ranked in the top 15%. Core courses include financial accounting systems, intermediate and advanced financial management, auditing, intermediate financial accounting, management accounting, and financial management.",
+          highlights: [
+            "Received a Yunnan University of Finance and Economics scholarship.",
+            "Bronze award in the 15th Challenge Cup.",
+            "Worked in the student union office of the School of Accounting."
+          ]
+        }
+      ]
     },
     internships: {
       index: "04",
       title: "Internships",
-      items: []
+      items: [
+        {
+          org: "Shanghai Yongfan Information Technology Co., Ltd.",
+          unit: "",
+          time: "2025.03–2025.04",
+          credential: "AI full-stack developer",
+          place: "Shanghai",
+          summary: "For automotive clients, I adapted the VS Code Continue coding assistant with the MCP protocol and Dify, and built an MCP server that connects to cloud APIs and a RAG workflow.",
+          highlights: [
+            "I rewrote the Continue plugin prompt templates.",
+            "I wrote an MCP server that connects to cloud APIs, set up a Dify RAG workflow on the server, and used a case library to retrieve signal and operation libraries.",
+            "These changes improved the model's accuracy and capability in a vertical domain."
+          ]
+        },
+        {
+          org: "SF Express · Fengtu Technology",
+          unit: "Shenzhen",
+          time: "2024.05–2024.08",
+          credential: "Finance assistant",
+          place: "Shenzhen",
+          summary: "I handled bank-statement entry for the Shunxiang fueling platform, expense review, station-contract approval, inventory counts, and input-VAT ledgers.",
+          highlights: [
+            "I entered bank statements from group affiliates on the Shunxiang fueling platform into the Hao Accounting system.",
+            "I reviewed travel and other expense claims in the OA system for Zhejiang Fengxing Huiyun, a SF subsidiary, to keep the process compliant.",
+            "As a finance BP, I approved station contracts for the Shunxiang fueling platform so business, legal, and finance formed a closed loop.",
+            "I ran quarter-end warehouse inventory counts and managed the input-VAT ledger."
+          ]
+        },
+        {
+          org: "ShineWing Certified Public Accountants",
+          unit: "Big Eight",
+          time: "2022.03–2022.08",
+          credential: "Finance assistant",
+          place: "To be added",
+          summary: "In the audit team, I took part in due diligence for Yiliang Tiancheng Mining Co., Ltd., covering fixed-asset counts, confirmation of receivables and payables, and the full audit process.",
+          highlights: [
+            "I handled fixed-asset counts and verified confirmation information for receivables and payables.",
+            "I checked with the engagement lead whether the amount and nature of misstatements exceeded the clearly trivial threshold.",
+            "I took part in the full audit workflow."
+          ]
+        }
+      ]
     },
     life: {
       index: "05",
@@ -568,12 +709,12 @@ window.SITE = {
     contact: {
       index: "06",
       title: "Contact",
-      lede: "I have not added my contact details yet.",
+      lede: "You can reach me by email or phone.",
       channels: [
-        { label: "Email", value: "To be added" },
-        { label: "Phone", value: "To be added" },
-        { label: "LinkedIn", value: "To be added" },
-        { label: "Other", value: "To be added" }
+        { label: "Email", value: "1142276020@qq.com" },
+        { label: "Phone", value: "+86 15240986387" },
+        { label: "Hometown", value: "Lijiang, Yunnan" },
+        { label: "LinkedIn", value: "To be added" }
       ]
     },
     fields: {
