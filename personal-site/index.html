@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="notranslate" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>和媛媛 · 求职作品集</title>
+  <meta name="description" content="我的求职作品集。">
+  <meta name="theme-color" content="#0e2236">
+  <meta property="og:title" content="和媛媛 · 求职作品集">
+  <meta property="og:description" content="我的求职作品集。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">跳到主要内容</a>
+  <noscript>
+    <p class="noscript">请启用 JavaScript 查看此页面。JavaScript is required to view this page.</p>
+  </noscript>
+
+  <header class="site-header" id="top">
+    <div class="shell header-bar">
+      <a class="wordmark" href="#top" data-i18n="brand">和媛媛</a>
+      <nav class="nav" aria-label="页面导航">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+          <span class="burger" aria-hidden="true"><span></span></span>
+          <span class="menu-label">菜单</span>
+        </button>
+        <div class="nav-panel" id="nav-panel">
+          <div class="nav-panel-inner">
+            <ul class="nav-list">
+              <li><a href="#about" data-i18n="nav.about">关于</a></li>
+              <li><a href="#work" data-i18n="nav.work">工作</a></li>
+              <li><a href="#education" data-i18n="nav.education">教育</a></li>
+              <li><a href="#internships" data-i18n="nav.internships">实习</a></li>
+              <li><a href="#life" data-i18n="nav.life">生活</a></li>
+              <li><a href="#contact" data-i18n="nav.contact">联系</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="lang" role="group" aria-label="语言">
+        <button type="button" data-lang-option="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title" data-i18n="hero.kicker"></h1>
+          <p class="lede" data-i18n="hero.lede"></p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#work" data-i18n="hero.primaryCta"></a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.secondaryCta"></a>
+          </div>
+          <aside class="dossier" aria-labelledby="dossier-title">
+            <p class="dossier-title" id="dossier-title" data-i18n="hero.dossierTitle"></p>
+            <dl id="hero-facts"></dl>
+          </aside>
+        </div>
+        <figure class="portrait">
+          <span class="portrait-plane" aria-hidden="true"></span>
+          <img src="assets/portrait.jpg" alt="和媛媛" width="808" height="1024">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="about.index"></p>
+          <h2 id="about-title" data-i18n="about.title"></h2>
+        </div>
+        <div class="about-copy" id="about-copy"></div>
+      </div>
+    </section>
+
+    <section class="section band" id="work" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="work.index"></p>
+          <h2 id="work-title" data-i18n="work.title"></h2>
+        </div>
+        <div class="cards" id="work-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="education.index"></p>
+          <h2 id="education-title" data-i18n="education.title"></h2>
+        </div>
+        <div class="cards" id="education-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="internships" aria-labelledby="internships-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="internships.index"></p>
+          <h2 id="internships-title" data-i18n="internships.title"></h2>
+        </div>
+        <div class="cards" id="internships-list"></div>
+      </div>
+    </section>
+
+    <section class="section life" id="life" aria-labelledby="life-title">
+      <div class="shell life-grid">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="life.index"></p>
+          <h2 id="life-title" data-i18n="life.title"></h2>
+        </div>
+        <p class="statement" data-i18n="life.body"></p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="section-heading">
+          <p class="section-index" data-i18n="contact.index"></p>
+          <h2 id="contact-title" data-i18n="contact.title"></h2>
+          <p class="contact-lede" data-i18n="contact.lede"></p>
+        </div>
+        <ul class="channels" id="contact-channels"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-bar">
+      <p data-i18n="footer.note"></p>
+      <a href="#top" data-i18n="ui.backToTop"></a>
+    </div>
+  </footer>
+
+  <div id="lang-status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
