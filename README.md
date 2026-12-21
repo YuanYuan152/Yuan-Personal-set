@@ -12,13 +12,13 @@
 
 ## GitHub Pages
 
-站点放在仓库根目录，不需要自定义域名。
+站点放在仓库根目录，仓库名是 `YuanYuan152.github.io`，不需要自定义域名。
 
 1. 把 `main` 分支推上去。
 2. 打开仓库的 **Settings → Pages**。
 3. **Build and deployment** 选择 **Deploy from a branch**。
 4. Branch 选 **main**，文件夹选 **/ (root)**，保存。
-5. 发布地址形如 `https://<username>.github.io/personal-site/`。
+5. 发布地址是 `https://yuanyuan152.github.io/`。
 
 仓库里有 `.nojekyll`，Pages 会按原文件提供页面。
 
@@ -42,12 +42,12 @@ Education, internships, life, and contact details are not in the review, so thos
 
 ### GitHub Pages
 
-The site is served from the repository root. No custom domain is required.
+The site is served from the repository root. The repository is named `YuanYuan152.github.io`, so no custom domain is required.
 
 1. Push the `main` branch.
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select branch **main** and folder **/ (root)**, then save.
-5. The published URL looks like `https://<username>.github.io/personal-site/`.
+5. The published URL is `https://yuanyuan152.github.io/`.
 
 `.nojekyll` is included so Pages serves the files as they are.
