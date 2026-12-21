@@ -1,4 +1,4 @@
-# 和媛媛 · 求职作品集
+# 和媛媛 · 个人网页
 
 静态个人站点，中文 / 英文切换，没有构建步骤。用浏览器直接打开 `index.html`，或用任意静态服务器打开本目录。
 
@@ -32,7 +32,7 @@
 
 ## English
 
-Static portfolio with a Chinese / English toggle. No build step. Open `index.html`, or serve this folder with any static file server.
+Static personal website with a Chinese / English toggle. No build step. Open `index.html`, or serve this folder with any static file server.
 
 All visible copy lives in [`js/content.js`](js/content.js), with parallel `zh` and `en` objects. The toggle is stored in `localStorage` as `he-yuanyuan-lang`. Chinese is the default.
 

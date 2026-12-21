@@ -34,8 +34,8 @@
 window.SITE = {
   zh: {
     meta: {
-      title: "和媛媛 · 求职作品集",
-      description: "我的求职作品集。",
+      title: "和媛媛 · 个人网页",
+      description: "和媛媛的个人网页。",
       langStatus: "已切换为中文"
     },
     brand: "和媛媛",
@@ -380,13 +380,13 @@ window.SITE = {
       learned: "我学到的"
     },
     footer: {
-      note: "和媛媛 · 求职作品集"
+      note: "和媛媛 · 个人网页"
     }
   },
   en: {
     meta: {
-      title: "He Yuanyuan · Professional portfolio",
-      description: "My professional portfolio.",
+      title: "He Yuanyuan · Personal website",
+      description: "He Yuanyuan's personal website.",
       langStatus: "Switched to English"
     },
     brand: "He Yuanyuan",
@@ -731,7 +731,7 @@ window.SITE = {
       learned: "What I learned"
     },
     footer: {
-      note: "He Yuanyuan · Professional portfolio"
+      note: "He Yuanyuan · Personal website"
     }
   }
 };
